@@ -1,0 +1,17 @@
+# Compilação CMake
+build/
+*.uf2
+*.elf
+*.bin
+*.map
+*.hex
+*.dis
+*.ninja
+
+# VS Code
+.vscode/
+
+# Wokwi / Temp
+*.backup
+*.tmp
+*.log
